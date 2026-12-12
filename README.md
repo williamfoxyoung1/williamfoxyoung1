@@ -7,6 +7,18 @@ database administration, system monitoring, and IT automation.
 
 ---
 
+## 🗄️ Database Administration Projects
+
+### Python & SQL
+- **[SQL Server Health Monitor](https://github.com/williamfoxyoung1/sql-server-health-monitor)** — Monitors database availability, storage utilization, backup status, active connections, and blocked requests.
+- **[Database Integrity Monitor](https://github.com/williamfoxyoung1/sql-database-integrity-monitor)** — Uses SHA-256 hashing and database baselining to detect record additions, deletions, modifications, and schema changes.
+- **[Database Failed Login Detector](https://github.com/williamfoxyoung1/sql-failed-login-detector)** — Monitors SQL Server authentication failures, generates threshold-based alerts, and exports structured JSON logs for SIEM integration.
+
+### PowerShell & SQL
+- **[Automated Database Backup & Recovery](https://github.com/williamfoxyoung1/sql-server-backup-recovery)** — Automates SQL Server backups, checksum verification, activity logging, and database recovery.
+
+---
+
 ## 🛡️ Cybersecurity Projects
 
 ### Python
@@ -22,18 +34,6 @@ database administration, system monitoring, and IT automation.
 
 ### Java
 - **[Process Lifecycle Manager](https://github.com/williamfoxyoung1/windows-process-evasion-poc)** — Proof-of-concept demonstrating Windows process monitoring and application lifecycle behavior.
-
----
-
-## 🗄️ Database Administration Projects
-
-### Python & SQL
-- **[SQL Server Health Monitor](https://github.com/williamfoxyoung1/sql-server-health-monitor)** — Monitors database availability, storage utilization, backup status, active connections, and blocked requests.
-- **[Database Integrity Monitor](https://github.com/williamfoxyoung1/sql-database-integrity-monitor)** — Uses SHA-256 hashing and database baselining to detect record additions, deletions, modifications, and schema changes.
-- **[Database Failed Login Detector](https://github.com/williamfoxyoung1/sql-failed-login-detector)** — Monitors SQL Server authentication failures, generates threshold-based alerts, and exports structured JSON logs for SIEM integration.
-
-### PowerShell & SQL
-- **[Automated Database Backup & Recovery](https://github.com/williamfoxyoung1/sql-server-backup-recovery)** — Automates SQL Server backups, checksum verification, activity logging, and database recovery.
 
 ---
 
