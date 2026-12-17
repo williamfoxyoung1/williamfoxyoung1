@@ -90,6 +90,35 @@ Cybersecurity | Database Administration | IT Automation
 
 ---
 
+## Education
+
+### Western Governors University
+**Bachelor of Science — Cybersecurity and Information Assurance**
+
+### Trident Technical College
+**Associate of Science — Cybersecurity**
+
+- GPA: 3.9
+- Summa Cum Laude
+
+---
+
+## Professional Experience
+
+### IT Work-Study — Trident Technical College
+
+- Provided hardware, software, and network troubleshooting across campus facilities.
+- Configured workstations, deployed operating system images, and performed system updates.
+- Supported Active Directory administration and IT service ticket management.
+
+### 9-1-1 Public Safety Telecommunicator
+
+- Operated mission-critical public safety information systems.
+- Processed sensitive information while maintaining confidentiality and accuracy.
+- Developed experience in incident prioritization, critical thinking, and time-sensitive decision-making.
+
+---
+
 ## GitHub Stats
 
 <p align="center">
