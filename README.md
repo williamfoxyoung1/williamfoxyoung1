@@ -90,19 +90,6 @@ Cybersecurity | Database Administration | IT Automation
 
 ---
 
-## Education
-
-### Western Governors University
-**Bachelor of Science — Cybersecurity and Information Assurance**
-
-### Trident Technical College
-**Associate of Science — Cybersecurity**
-
-- GPA: 3.9
-- Summa Cum Laude
-
----
-
 ## GitHub Stats
 
 <p align="center">
